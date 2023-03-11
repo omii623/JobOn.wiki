@@ -1,6 +1,6 @@
 Welcome to the JobOn wiki!
 
-* GIT *
+**GIT**
 
 git config --global user.name "name"
 
@@ -10,28 +10,28 @@ git config --global core.editor "code --wait"    (vagy vim vagy nano ...)
 
 
 
-git remote -v             (kihez tartozik (nem használjuk))
+* git remote -v             (kihez tartozik (nem használjuk))
 
-git commit                (üzenet a változásról)
+* git commit                (üzenet a változásról)
 
-git commit -m "uzi"       (üzenet egy soros)
+* git commit -m "uzi"       (üzenet egy soros)
 
-git status                (mi módosult)
+* git status                (mi módosult)
 
-git add <file>            (mi tartozik a commithoz)
+* git add <file>            (mi tartozik a commithoz)
 
-git log                   (előzmények mindenkié)
+* git log                   (előzmények mindenkié)
 
-git show                  (minden aktuális változtatás)
+* git show                  (minden aktuális változtatás)
 
-git diff                  (nem feltöltött változtat6ások)
+* git diff                  (nem feltöltött változtat6ások)
 
-git branch                (melyik ág és milyenek vannak még)
+* git branch                (melyik ág és milyenek vannak még)
 
-git checkout <branch>     (ág váltás)
+* git checkout <branch>     (ág váltás)
 
-git checkout -b <branch>  (ág váltás és létrehozás)
+* git checkout -b <branch>  (ág váltás és létrehozás)
 
-git push origin <branch>
+* git push origin <branch>
 
-git pull
+* git pull
